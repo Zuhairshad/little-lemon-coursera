@@ -1,0 +1,37 @@
+.bookingPage {
+    min-height: calc(100vh - 200px);
+}
+
+.bookingHeader {
+    background-color: var(--primary-green);
+    color: var(--text-light);
+    padding: var(--spacing-2xl) 0 var(--spacing-xl);
+    text-align: center;
+}
+
+.bookingHeader h1 {
+    color: var(--primary-yellow);
+    margin-bottom: var(--spacing-sm);
+}
+
+.subtitle {
+    font-size: 1.125rem;
+    color: var(--highlight-white);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.bookingContent {
+    padding: var(--spacing-2xl) 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .bookingHeader {
+        padding: var(--spacing-xl) 0 var(--spacing-lg);
+    }
+
+    .bookingContent {
+        padding: var(--spacing-lg) 0;
+    }
+}

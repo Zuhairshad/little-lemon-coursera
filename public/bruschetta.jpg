@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#EDEFEE"/>
+  <rect x="50" y="80" width="300" height="140" fill="#D4A574" rx="10"/>
+  <rect x="80" y="100" width="80" height="100" fill="#EE9972"/>
+  <rect x="180" y="100" width="80" height="100" fill="#EE9972"/>
+  <rect x="280" y="100" width="40" height="100" fill="#88D498"/>
+  <text x="200" y="270" font-family="Arial" font-size="20" fill="#495E57" text-anchor="middle">Bruschetta</text>
+</svg>
